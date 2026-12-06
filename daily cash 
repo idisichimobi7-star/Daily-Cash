@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Cash</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f5f2;
+      text-align: center;
+      padding: 30px;
+    }
+
+    .app {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      max-width: 400px;
+      margin: auto;
+    }
+
+    h1 {
+      color: #138b45;
+    }
+
+    button {
+      background: #138b45;
+      color: white;
+      border: none;
+      padding: 14px 25px;
+      border-radius: 8px;
+      font-size: 16px;
+      margin: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="app">
+    <h1>Daily Cash 💰</h1>
+    <p>Welcome to Daily Cash!</p>
+
+    <h2>Your balance</h2>
+    <h2 id="balance">₦0</h2>
+
+    <button onclick="earn()">Claim Daily Reward</button>
+
+    <p id="message">Come back every day for rewards!</p>
+  </div>
+
+  <script>
+    let balance = 0;
+
+    function earn() {
+      balance += 10;
+
+      document.getElementById("balance").innerText = "₦" + balance;
+
+      document.getElementById("message").innerText =
+        "Demo reward claimed!";
+    }
+  </script>
+</body>
+</html>
